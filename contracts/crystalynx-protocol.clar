@@ -1,0 +1,1 @@
+;; CrystaLynx Protocol  - Interdimensional Information Crystallization Protocol
